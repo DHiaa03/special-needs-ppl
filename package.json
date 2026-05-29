@@ -1,0 +1,19 @@
+{
+  "name": "ablenest-interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "verify:visual": "node scripts/verify-visual.mjs"
+  },
+  "dependencies": {
+    "lucide": "^0.468.0",
+    "three": "^0.167.1",
+    "vite": "^5.4.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}
